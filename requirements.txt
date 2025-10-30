@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+watchdog
+bandit
+pip-audit
+httpx
+colorama
+pytest
+cython
+pandas
